@@ -1,0 +1,9 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+
+body { margin: 0; min-height: 100vh; padding: 2rem 1rem; display: grid; justify-items: center; align-content: start; gap: 1.25rem; background: #f3f4f6; color: #111827; }
+.MAIN { font-size: clamp(1.75rem, 5vw, 2.5rem); font-weight: 700; }
+.btn { border: 0; border-radius: .5rem; padding: .75rem 1.5rem; background: #2563eb; color: white; font: inherit; font-weight: 600; cursor: pointer; }
+.btn:hover { background: #1d4ed8; }
+#webcam-container, #label-container { width: min(100%, 20rem); text-align: center; }
+#webcam-container canvas { max-width: 100%; height: auto; border-radius: .75rem; }
+#label-container > div { padding: .35rem; }
